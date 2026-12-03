@@ -1,0 +1,56 @@
+{
+  "name": "Pankaj Soni",
+  "title": "B.TECH CIVIL ENGG / IIT INDORE",
+  "bio": "AI/ML enthusiast building RL trading systems.",
+  "focus": "1503",
+  "roles": [
+    "SPECIALIST / CODEFORCES MAX 1503",
+    "ACTIVE MEMBER / CFA CLUB IIT INDORE",
+    "AI / ML ENTHUSIAST / RL + TRADING"
+  ],
+  "stack": {
+    "LANGUAGES": [
+      "C/C++",
+      "Python",
+      "SQL",
+      "Java",
+      "MATLAB"
+    ],
+    "AI / ML": [
+      "Reinforcement Learning",
+      "Deep Learning",
+      "PyTorch",
+      "Gymnasium"
+    ],
+    "QUANT / DATA": [
+      "XGBoost",
+      "LightGBM",
+      "pandas",
+      "NumPy"
+    ],
+    "COMPETITIVE": [
+      "DSA",
+      "Binary Search",
+      "Greedy",
+      "Dynamic Programming"
+    ]
+  },
+  "projects": [
+    {
+      "name": "CRYPTO RL STRATEGY",
+      "summary": "PPO + Cascaded LSTM trader with a custom backtesting engine.",
+      "tag": "IITISoC PROJECT",
+      "tech": "PPO / Cascaded LSTM / LightGBM SHAP / PyTorch",
+      "url": "https://github.com/Raj-Karmhe/RL-based-cryptocurrency-trader"
+    },
+    {
+      "name": "EBULLIENT SECURITIES",
+      "summary": "HA + KAMA + XGBoost + RL strategy with strict no-peeking rules.",
+      "tag": "INTER IIT PRACTICE PS",
+      "tech": "XGBoost / Reinforcement Learning / KAMA / Heikin-Ashi",
+      "url": "https://github.com/pankajsoni1661-stack"
+    }
+  ],
+  "linkedin": "https://www.linkedin.com/in/pankaj-soni-719b57388",
+  "github": "https://github.com/pankajsoni1661-stack"
+}

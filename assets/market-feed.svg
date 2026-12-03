@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="236"
+     viewBox="0 0 300 236" role="img" aria-labelledby="t d"
+     font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace">
+  <title id="t">Market feed</title>
+  <desc id="d">Animated candlestick chart, illustrative only</desc>
+  <defs>
+    <filter id="glow" x="-30%" y="-60%" width="160%" height="220%"
+            color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#00ffcc" stroke-opacity=".08"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d151c"/>
+      <stop offset="1" stop-color="#080b10"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00ffcc" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#00ffcc" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#00ffcc" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><path d="M14 0H300V222L286 236H0V14Z"/></clipPath>
+  </defs>
+  <path d="M14 0H300V222L286 236H0V14Z" fill="url(#bg)"/>
+  <path d="M14 0H300V222L286 236H0V14Z" fill="url(#grid)"/>
+  <g clip-path="url(#clip)">
+    <rect x="-200" y="0" width="200" height="236" fill="url(#sweep)">
+      <animateTransform attributeName="transform" type="translate"
+        from="0 0" to="500 0" dur="7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <path d="M14 0H300V222L286 236H0V14Z" fill="none" stroke="#00ffcc" stroke-opacity=".32" stroke-width="1.2"/>
+  <path d="M14 0H300V222L286 236H0V14Z" fill="none" stroke="#00ffcc" stroke-width="2.2"
+        pathLength="1000" stroke-dasharray="90 910" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" from="1000" to="0"
+             dur="7s" repeatCount="indefinite"/>
+  </path>
+  <path d="M260 10H290V40" fill="none" stroke="#00ffcc" stroke-width="2"/>
+  <path d="M10 196V226H40" fill="none" stroke="#00ffcc" stroke-width="2"/>
+
+  <path d="M16 50H284" stroke="#00ffcc" stroke-opacity=".08"/><path d="M16 80H284" stroke="#00ffcc" stroke-opacity=".08"/><path d="M16 110H284" stroke="#00ffcc" stroke-opacity=".08"/><path d="M16 140H284" stroke="#00ffcc" stroke-opacity=".08"/><path d="M16 170H284" stroke="#00ffcc" stroke-opacity=".08"/>
+  
+  <path d="M28.0 130V148" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="23.0" y="140" width="10" height="3" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="140;150;140" dur="3.0s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M44.5 109V145" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="39.5" y="121" width="10" height="19" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="121;114;121" dur="3.7s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M61.0 109V126" stroke="#ff0055" stroke-opacity=".8"/>
+  <rect x="56.0" y="121" width="10" height="3" fill="#ff0055" fill-opacity=".75">
+    <animate attributeName="y" values="121;117;121" dur="4.4s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M77.5 92V127" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="72.5" y="102" width="10" height="20" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="102;105;102" dur="5.1s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M94.0 79V109" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="89.0" y="84" width="10" height="18" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="84;91;84" dur="5.8s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M110.5 79V93" stroke="#ff0055" stroke-opacity=".8"/>
+  <rect x="105.5" y="84" width="10" height="5" fill="#ff0055" fill-opacity=".75">
+    <animate attributeName="y" values="84;81;84" dur="3.0s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M127.0 79V111" stroke="#ff0055" stroke-opacity=".8"/>
+  <rect x="122.0" y="89" width="10" height="18" fill="#ff0055" fill-opacity=".75">
+    <animate attributeName="y" values="89;80;89" dur="3.7s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M143.5 87V111" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="138.5" y="99" width="10" height="8" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="99;93;99" dur="4.4s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M160.0 89V109" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="155.0" y="95" width="10" height="4" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="95;102;95" dur="5.1s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M176.5 70V103" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="171.5" y="82" width="10" height="13" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="82;77;82" dur="5.8s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M193.0 73V89" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="188.0" y="82" width="10" height="3" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="82;75;82" dur="3.0s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M209.5 78V100" stroke="#ff0055" stroke-opacity=".8"/>
+  <rect x="204.5" y="82" width="10" height="13" fill="#ff0055" fill-opacity=".75">
+    <animate attributeName="y" values="82;91;82" dur="3.7s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M226.0 74V106" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="221.0" y="86" width="10" height="9" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="86;89;86" dur="4.4s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M242.5 73V97" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="237.5" y="84" width="10" height="3" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="84;85;84" dur="5.1s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M259.0 76V91" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="254.0" y="82" width="10" height="3" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="82;79;82" dur="5.8s" repeatCount="indefinite"/>
+  </rect>
+  <path d="M275.5 70V90" stroke="#00ffcc" stroke-opacity=".8"/>
+  <rect x="270.5" y="82" width="10" height="3" fill="#00ffcc" fill-opacity=".75">
+    <animate attributeName="y" values="82;87;82" dur="3.0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="18" y="222" font-size="10" fill="#6b8a99" letter-spacing="2">ILLUSTRATIVE DATA</text>
+</svg>
