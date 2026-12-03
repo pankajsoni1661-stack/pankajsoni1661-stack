@@ -66,7 +66,7 @@
 </h2>
 
 <p align="center">
-  <a href="https://github.com/pankajsoni1661-stack">
+  <a href="https://github.com/Raj-Karmhe/RL-based-cryptocurrency-trader">
     <img src="./assets/mission-01.svg" width="100%"
          alt="Mission 01: CRYPTO RL STRATEGY — PPO + Cascaded LSTM trader with a custom backtesting engine." />
   </a>
@@ -117,7 +117,17 @@
 
 <!-- GITHUB-TELEMETRY:START -->
 
-*Activity appears after the first successful refresh.*
+<p align="center">
+  <a href="https://github.com/pankajsoni1661-stack#overview">
+    <img src="./assets/signal.svg" width="100%" alt="24 contributions and 10 active days in the last year, 4 original public repositories, 0 followers" />
+  </a>
+</p>
+
+<div align="center">
+
+<sub>**24** contributions · **10** active days · **4** original public repositories &nbsp; / &nbsp; **0** followers · last 365 UTC dates · updated 03 Dec 2026 · 12:08 UTC · GitHub GraphQL API</sub>
+
+</div>
 
 <!-- GITHUB-TELEMETRY:END -->
 
