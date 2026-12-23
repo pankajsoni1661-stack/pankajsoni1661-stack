@@ -2,7 +2,7 @@
      viewBox="0 0 1100 422" role="img" aria-labelledby="t d"
      font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','Courier New',monospace">
   <title id="t">GitHub activity signal</title>
-  <desc id="d">27 contributions and 11 active days in the last year, 5 original public repositories, 0 followers.</desc>
+  <desc id="d">27 contributions and 11 active days in the last year, 5 original public repositories, 1 followers.</desc>
   <defs>
     <filter id="glow" x="-30%" y="-60%" width="160%" height="220%"
             color-interpolation-filters="sRGB">
@@ -89,7 +89,7 @@
     <text x="839.0" y="54" font-size="11" fill="#6b8a99"
           letter-spacing="3">FOLLOWERS</text>
     <text x="839.0" y="104" font-size="48" font-weight="800"
-          fill="#ffb020" filter="url(#glow)">0
+          fill="#ffb020" filter="url(#glow)">1
       <animate attributeName="opacity" values="1;.75;1" dur="3.5s"
                begin="1.5s" repeatCount="indefinite"/>
     </text>
@@ -119,5 +119,5 @@
     <animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/>
   </circle>
   <text x="54" y="398" font-size="11" fill="#b8cfd0"
-        letter-spacing="2">LIVE SNAPSHOT  //  23 DEC 2026 · 02:36 UTC  //  GITHUB GRAPHQL API</text>
+        letter-spacing="2">LIVE SNAPSHOT  //  23 DEC 2026 · 10:27 UTC  //  GITHUB GRAPHQL API</text>
 </svg>
